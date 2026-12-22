@@ -1,4 +1,4 @@
-"""Solana 1H paper sprint bot, first draft after team review.
+"""Solana 1H paper sprint bot, revised after team review.
 
 Cross-sectional momentum with a cash gate: rank the seven
 symbols by 12-bar return, require the 24-bar trend to agree,
